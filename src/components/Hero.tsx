@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronDown, Download, Mail } from 'lucide-react';
+import MituImage from '@/assets/Mitu.jpg';
 
 const Hero: React.FC = () => {
   const [text, setText] = useState('');
@@ -42,7 +43,7 @@ const Hero: React.FC = () => {
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         <div className="mb-8 transform hover:scale-105 transition-transform duration-300">
           <img
-            src="/src/assets/Mitu.jpg"
+            src={MituImage}
             alt="Sadia Islam Mitu"
             className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-blue-400/50 shadow-2xl hover:border-blue-300 transition-colors duration-300"
           />

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Calendar, GraduationCap, MapPin } from 'lucide-react';
+import MituImage from '@/assets/Mitu.jpg';
 
 const About: React.FC = () => {
   return (
@@ -90,7 +91,7 @@ const About: React.FC = () => {
           <div className="relative">
             <div className="relative z-10 transform hover:scale-105 transition-transform duration-500">
               <img
-                src="/src/assets/Mitu.jpg"
+                src={MituImage}
                 alt="Sadia Islam Mitu"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl border-4 border-white dark:border-slate-700"
               />

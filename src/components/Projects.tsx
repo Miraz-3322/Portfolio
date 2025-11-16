@@ -1,12 +1,15 @@
 import React from 'react';
 import { ExternalLink, Github, Zap, Lightbulb, Wind } from 'lucide-react';
+import MotorProtectionImage from '@/assets/MotorProtection.jpg';
+import SmartStreetLightImage from '@/assets/SmartStreetLight.jpg';
+import HybridSystemImage from '@/assets/Hybrid-Wind-and-Solar-System.jpg';
 
 const Projects: React.FC = () => {
   const projects = [
     {
       title: 'Industrial Motor Protection System',
       description: 'Advanced protection system for industrial motors with real-time monitoring, overload detection, and automated shutdown mechanisms.',
-      image: '/src/assets/MotorProtection.jpg',
+      image: MotorProtectionImage,
       tech: ['PLC', 'Relay Circuits', 'Sensors'],
       type: 'EEE Project',
       icon: Zap
@@ -14,7 +17,7 @@ const Projects: React.FC = () => {
     {
       title: 'Smart Streetlight System',
       description: 'IoT-based intelligent street lighting solution with automatic brightness control, motion detection, and energy optimization features.',
-      image: '/src/assets/SmartStreetLight.jpg',
+      image: SmartStreetLightImage,
       tech: ['Arduino', 'LDR Sensors', 'LED Drivers'],
       type: 'EEE Project',
       icon: Lightbulb
@@ -22,7 +25,7 @@ const Projects: React.FC = () => {
     {
       title: 'Hybrid Solar-Wind Energy Management System',
       description: 'Integrated renewable energy system combining solar and wind power with intelligent load management and battery storage optimization.',
-      image: '/src/assets/Hybrid-Wind-and-Solar-System.jpg',
+      image: HybridSystemImage,
       tech: ['Power Electronics', 'MPPT', 'Energy Storage'],
       type: 'EEE Project',
       icon: Wind
